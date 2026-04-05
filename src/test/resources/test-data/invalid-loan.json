@@ -1,0 +1,9 @@
+{
+  "applicantName": "X",
+  "age": 0,
+  "monthlyIncome": 0,
+  "requestedAmount": 500,
+  "termMonths": 3,
+  "employmentStatus": "EMPLOYED",
+  "creditHistoryStatus": "GOOD"
+}

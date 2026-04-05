@@ -1,0 +1,9 @@
+{
+  "applicantName": "John Doe",
+  "age": 30,
+  "monthlyIncome": 80000.00,
+  "requestedAmount": 50000.00,
+  "termMonths": 12,
+  "employmentStatus": "EMPLOYED",
+  "creditHistoryStatus": "GOOD"
+}

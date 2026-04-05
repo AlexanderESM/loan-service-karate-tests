@@ -1,0 +1,9 @@
+{
+  "applicantName": "Borderline Applicant",
+  "age": 22,
+  "monthlyIncome": 5000.00,
+  "requestedAmount": 50000.00,
+  "termMonths": 36,
+  "employmentStatus": "SELF_EMPLOYED",
+  "creditHistoryStatus": "NONE"
+}

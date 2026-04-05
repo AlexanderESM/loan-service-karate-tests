@@ -1,0 +1,9 @@
+{
+  "applicantName": "Low Income User",
+  "age": 25,
+  "monthlyIncome": 1000.00,
+  "requestedAmount": 90000.00,
+  "termMonths": 360,
+  "employmentStatus": "UNEMPLOYED",
+  "creditHistoryStatus": "BAD"
+}
